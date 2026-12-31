@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Order Quantity",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "JvYRCF4ebU-8-Riv6dNTEg",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/JvYRCF4ebU-8-Riv6dNTEg",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/4RIjBWE_YE6DQ_ZEenNUww",
+  "Created": "2026-11-26T10:25:45.0079655Z",
+  "Updated": "2026-11-26T10:25:45.0079655Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Pending approval",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "pbhmDAjB-0iJ60YSWFSR6w",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/pbhmDAjB-0iJ60YSWFSR6w",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/pP496hrGf0GbQSV4W4TaFw",
+  "Created": "2026-10-08T09:05:46.2944008Z",
+  "Updated": "2026-10-08T09:05:46.2944008Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

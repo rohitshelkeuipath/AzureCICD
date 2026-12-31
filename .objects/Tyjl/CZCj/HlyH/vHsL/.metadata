@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Button Continue (Enter)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "vHsLZZHTrEarsUa2ujbRqg",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/vHsLZZHTrEarsUa2ujbRqg",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/HlyHd3ez1kyrWxAHl9AXUg",
+  "Created": "2026-12-02T09:34:41.8467703Z",
+  "Updated": "2026-12-02T09:34:41.8467703Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

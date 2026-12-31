@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="EmCMvjmqjkeG-SpbsIM9QA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dabpqy.ds-fa.oraclepdemos.com/fscmUI/redwood/procurement/requisitions/tabbar/shopping/shoppingcart" DesignTimeRectangle="1793, 1826, 60, 60" DesignTimeScaleFactor="2.5" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='lines' tag='OJ-LIST-VIEW' /&gt;&lt;webctrl class='oj-ux-ico-edit' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl id='lines' tag='OJ-LIST-VIEW' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl class='oj-ux-ico-edit' tag='SPAN' type='' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="d8c173df-7ba2-4e60-8874-4abc042a98b1" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Shopping Cart - View - Oracle Fusion Cloud Applications' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="0f00ffc7561d2a65668fcc0915bed35f.jpg" xmlns="">0B-C5LElwoEC5la6aXjJSAg</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

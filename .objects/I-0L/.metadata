@@ -1,0 +1,12 @@
+﻿{
+  "Name": "SAP Cloud Sign In_App",
+  "Type": "App",
+  "Id": "I-0LRApGh0aiBGPggGjvPQ",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/I-0LRApGh0aiBGPggGjvPQ",
+  "Created": "2026-12-01T13:27:13.5708885Z",
+  "Updated": "2026-12-01T13:27:13.5708885Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

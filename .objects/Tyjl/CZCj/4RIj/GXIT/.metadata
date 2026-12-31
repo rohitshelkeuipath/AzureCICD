@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Ship-to party",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "GXITUEc8mk2lp4oMKWpGNg",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/GXITUEc8mk2lp4oMKWpGNg",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/4RIjBWE_YE6DQ_ZEenNUww",
+  "Created": "2026-11-26T10:25:43.9972773Z",
+  "Updated": "2026-11-26T10:25:43.9972773Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

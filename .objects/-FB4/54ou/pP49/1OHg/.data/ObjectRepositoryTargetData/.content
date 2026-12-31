@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9rqcjUfGnEKkzF88GfKJIA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="idcs-2168b9fffeea413d902e69f0217cf1cc.identity.oraclecloud.com/ui/v1/signin" DesignTimeRectangle="1335, 1093, 1202, 130" DesignTimeScaleFactor="2.5" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='idcs-signin-basic-signin-form-username' tag='OJ-INPUT-TEXT' /&gt;&lt;webctrl id='idcs-signin-basic-signin-form-username|input' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='idcs-signin-basic-signin-form-username' tag='OJ-INPUT-TEXT' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='idcs-signin-basic-signin-form-username|input' tag='INPUT' type='text' class='oj-inputtext-input oj-text-field-input oj-component-initnode' aaname='Username' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="b898a1f1-81ac-4fb8-be66-3323ef1ed3e5" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Cloud Sign In' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1375, 1135, 157, 41" ElementType="Text" FullSelectorArgument="&lt;webctrl id='idcs-signin-basic-signin-form-username-labelled-by' tag='OJ-LABEL' /&gt;&lt;webctrl id='idcs-signin-basic-signin-form-username-labelled-by|label' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl id='idcs-signin-basic-signin-form-username-labelled-by' tag='OJ-LABEL' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='idcs-signin-basic-signin-form-username-labelled-by|label' tag='LABEL' type='' class='oj-component-initnode' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Username' /&gt;" Guid="52cfadc7-002c-40eb-af37-dbafc80c364f" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="35608c531dc47652fe45c34cc450c802.jpg" xmlns="">0Qf0N4DFOfUiJOn7gCXMElg</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

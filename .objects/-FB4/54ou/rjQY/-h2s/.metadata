@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Mouse",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "-h2s-nXkok2tb5488yYL-Q",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/-h2s-nXkok2tb5488yYL-Q",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/rjQY5kzAIkG_awrJAYJDQA",
+  "Created": "2026-10-06T13:07:05.4731321Z",
+  "Updated": "2026-10-06T13:07:05.4731321Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

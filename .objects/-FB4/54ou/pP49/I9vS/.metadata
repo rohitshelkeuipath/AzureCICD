@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Good afternoon, Natalie…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "I9vSODYfREmCy4iwzTa5QQ",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/I9vSODYfREmCy4iwzTa5QQ",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/pP496hrGf0GbQSV4W4TaFw",
+  "Created": "2026-10-08T07:25:35.9925614Z",
+  "Updated": "2026-10-08T07:25:35.9925614Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

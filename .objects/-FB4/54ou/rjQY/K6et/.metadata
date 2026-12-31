@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Search Box",
+  "Type": "Element",
+  "TaxonomyType": "None",
+  "Id": "K6eta42C_0mkKStet3T0GA",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/K6eta42C_0mkKStet3T0GA",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/rjQY5kzAIkG_awrJAYJDQA",
+  "Created": "2026-10-06T13:06:48.8436789Z",
+  "Updated": "2026-10-08T07:31:52.0266203Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

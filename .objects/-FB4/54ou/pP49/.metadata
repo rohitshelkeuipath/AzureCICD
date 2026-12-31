@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Oracle Fusion Cloud Applications",
+  "Type": "Screen",
+  "Id": "pP496hrGf0GbQSV4W4TaFw",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/pP496hrGf0GbQSV4W4TaFw",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/54ouq39qu0SYaFo8O4QDCw",
+  "Created": "2026-10-08T07:00:58.294122Z",
+  "Updated": "2026-10-08T07:00:58.294122Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

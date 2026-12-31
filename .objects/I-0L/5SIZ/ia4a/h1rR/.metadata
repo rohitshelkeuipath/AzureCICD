@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Password",
+  "Description": "Masked Password text box on the SAP Cloud sign-in form",
+  "Type": "Element",
+  "TaxonomyType": "None",
+  "Id": "h1rRnRoizkSjMWX_aje_8w",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/h1rRnRoizkSjMWX_aje_8w",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/ia4ayZuepUOj0HxA1CRxwg",
+  "Created": "2026-12-01T13:40:18.1656028Z",
+  "Updated": "2026-12-01T13:40:18.1656028Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Billing Details",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "pq2jKFVRMUaFaSYoQPPibQ",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/pq2jKFVRMUaFaSYoQPPibQ",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/pP496hrGf0GbQSV4W4TaFw",
+  "Created": "2026-10-08T09:00:22.7243287Z",
+  "Updated": "2026-10-08T09:00:22.7243287Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

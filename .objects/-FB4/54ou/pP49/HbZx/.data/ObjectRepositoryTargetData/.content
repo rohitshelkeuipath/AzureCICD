@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="fX8YDmDsqESXXJj5q5NwmA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dabpqy.ds-fa.oraclepdemos.com/fscmUI/redwood/procurement/requisitions/tabbar/shopping/shoppingcart" DesignTimeRectangle="397, 894, 1860, 60" DesignTimeScaleFactor="2.5" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='chargeAccountErrorMessageBanner2' tag='OJ-SP-MESSAGES-BANNER' /&gt;&lt;webctrl aria-role='heading' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl id='chargeAccountErrorMessageBanner2' tag='OJ-SP-MESSAGES-BANNER' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl aria-role='heading' tag='DIV' type='' class='oj-messagebanner-summary' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="8feb53bd-4021-4371-8b20-3ad4eef22812" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Shopping Cart - View - Oracle Fusion Cloud Applications' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="050ee9ec570891785e79dc648a58d007.jpg" xmlns="">0oCJJSkc5dkuUQ3qX4nRFhQ</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="HIdYtNpfUUmHUosg-UXl3Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dabpqy.ds-fa.oraclepdemos.com/fscmUI/redwood/procurement/requisitions/tabbar/shopping/requisitiondetails" DesignTimeRectangle="646, 561, 332, 60" DesignTimeScaleFactor="2.5" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='oj_generaloverviewpage_h' redwood-id='uidh' tag='OJ-SP-HEADER-GENERAL-OVERVIEW' /&gt;&lt;webctrl class='*oj-sp-header-general-overview-badge-text*' id='oj_generaloverviewpage_h_badge' redwood-id='uidbadge' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl id='oj_generaloverviewpage_h' redwood-id='uidh' tag='OJ-SP-HEADER-GENERAL-OVERVIEW' matching:id='fuzzy' fuzzylevel:id='0.0' matching:redwood-id='fuzzy' fuzzylevel:redwood-id='0.0' /&gt;&lt;webctrl class='*oj-sp-header-general-overview-badge-text*' id='oj_generaloverviewpage_h_badge' redwood-id='uidbadge' tag='SPAN' type='' fuzzylevel:class='0.0' matching:id='fuzzy' fuzzylevel:id='0.0' matching:redwood-id='fuzzy' fuzzylevel:redwood-id='0.0' /&gt;" Guid="e03ec6a0-3685-4de9-948b-6d7d49f0c89c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Requisition Details - View - Oracle Fusion Cloud Applications' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="6960f15ba335a486720d54e992fd8cee.jpg" xmlns="">0GSJJPthdfk6rQoISCVP3Qg</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

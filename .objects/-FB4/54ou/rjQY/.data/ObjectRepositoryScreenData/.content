@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="7spUenkdJEqpC9HgnUc-TA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-2568, -8, 2576, 1408" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAAK/INwWK6QAAABl0RVh0U29mdHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAAFISURBVDhPnVPZSsRAEFwyR67Zh3zSfoAP+aR8yX6L13obXU8UXUUUURRF8cCjpCaZJQesrg0FYXq6qrun0tmXEn/BXoldKbFTosNgEt3u1NguCGbaBEkC9Hpt8Lxyb0uIBgEv9PuYGMwnCb6MQd4iyPPi0mgEZFkbPGfkOd6NwWaNIE3HyWarxLfr0ImkKdZrBFQoE81itvtpjFUdC2UZ1n4joCqLP4zBWxzjJY5rBKuOgG/bHKGq+hrHeGZxY4RlR0BjTLvEC9/HkiOgo6Z9xlOtMfC8gmAoZW3WSUY60xonWuNIKSw4AlqyOutjFOE+DHEbhrgOAlz6Ps5936oeK4VDpew/Me8IaElu+CmK8BBFuAtD3AQBroLAzlpVPSh/pqEQmHMEtCRdtSGENQefZ0UIu2UuaiAEFj3PtkxVgsWzjqAMfvwLP4CZKcq+2BXhAAAAAElFTkSuQmCC" Selector="&lt;html app='chrome.exe' title='Oracle Fusion Cloud Applications' /&gt;" Url="https://dabpqy.ds-fa.oraclepdemos.com/fscmUI/faces/FuseWelcome?_afrLoop=2358262935034244&amp;_afrWindowMode=0&amp;_afrWindowId=2dyq3ns8breb3c&amp;_adf.ctrl-state=aa7h87koup6i8t_235&amp;_afrFS=16&amp;_afrMT=screen&amp;_afrMFW=2560&amp;_afrMFH=1249&amp;_afrMFDW=2560&amp;_afrMFDH=1440&amp;_afrMFC=8&amp;_afrMFCI=0&amp;_afrMFM=0&amp;_afrMFR=96&amp;_afrMFG=0&amp;_afrMFS=0&amp;_afrMFO=0" Version="V3">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="399544b37aa44352f53b5b0800ef6379.jpg" xmlns="">0c2X6yeg2AUOfGtHpDNV4QQ</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

@@ -1,0 +1,212 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Oracle_Cloud_Loginto_Oracle_Cloud" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:uta="clr-namespace:UiPath.Testing.Activities;assembly=UiPath.Testing.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="Password" Type="InArgument(x:String)" />
+    <x:Property Name="Username" Type="InArgument(x:String)" />
+  </x:Members>
+  <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.Testing.Activities</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel.Activities</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap:VirtualizedContainerService.HintSize="808,687.6566666666666" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence DisplayName="Oracle Cloud | Login to Oracle Cloud" sap:VirtualizedContainerService.HintSize="650,424.8" sap2010:WorkflowViewState.IdRef="Sequence_8">
+      <Sequence.Variables>
+        <Variable x:TypeArguments="x:String" Name="WelcomeText" />
+      </Sequence.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Username'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,56.8" sap2010:WorkflowViewState.IdRef="NTypeInto_4" InteractionMode="SameAsCard" ScopeIdentifier="f98b2caf-9dbb-4a25-820d-2a6a7ca05636" Text="[Username]" Version="V5">
+        <uix:NTypeInto.Target>
+          <uix:TargetAnchorable BrowserURL="idcs-2168b9fffeea413d902e69f0217cf1cc.identity.oraclecloud.com/ui/v1/signin" ContentHash="9rqcjUfGnEKkzF88GfKJIA" DesignTimeRectangle="1335, 1093, 1202, 130" DesignTimeScaleFactor="2.5" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='idcs-signin-basic-signin-form-username' tag='OJ-INPUT-TEXT' /&gt;&lt;webctrl id='idcs-signin-basic-signin-form-username|input' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='idcs-signin-basic-signin-form-username' tag='OJ-INPUT-TEXT' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='idcs-signin-basic-signin-form-username|input' tag='INPUT' type='text' class='oj-inputtext-input oj-text-field-input oj-component-initnode' aaname='Username' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="b898a1f1-81ac-4fb8-be66-3323ef1ed3e5" InformativeScreenshot="35608c531dc47652fe45c34cc450c802.jpg" Reference="XySeAoy6JE21gBYDi-jlIA/1OHgnD4VP0C8p2sgJRzxuQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Cloud Sign In' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+            <uix:TargetAnchorable.Anchors>
+              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                <uix:Target DesignTimeRectangle="1375, 1135, 157, 41" ElementType="Text" FullSelectorArgument="&lt;webctrl id='idcs-signin-basic-signin-form-username-labelled-by' tag='OJ-LABEL' /&gt;&lt;webctrl id='idcs-signin-basic-signin-form-username-labelled-by|label' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl id='idcs-signin-basic-signin-form-username-labelled-by' tag='OJ-LABEL' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='idcs-signin-basic-signin-form-username-labelled-by|label' tag='LABEL' type='' class='oj-component-initnode' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Username' /&gt;" Guid="52cfadc7-002c-40eb-af37-dbafc80c364f" SearchSteps="FuzzySelector" />
+              </scg:List>
+            </uix:TargetAnchorable.Anchors>
+            <uix:TargetAnchorable.PointOffset>
+              <uix:PointOffset />
+            </uix:TargetAnchorable.PointOffset>
+          </uix:TargetAnchorable>
+        </uix:NTypeInto.Target>
+        <uix:NTypeInto.VerifyOptions>
+          <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+            <uix:VerifyExecutionTypeIntoOptions.Retry>
+              <InArgument x:TypeArguments="x:Boolean" />
+            </uix:VerifyExecutionTypeIntoOptions.Retry>
+            <uix:VerifyExecutionTypeIntoOptions.Timeout>
+              <InArgument x:TypeArguments="x:Double" />
+            </uix:VerifyExecutionTypeIntoOptions.Timeout>
+          </uix:VerifyExecutionTypeIntoOptions>
+        </uix:NTypeInto.VerifyOptions>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </uix:NTypeInto>
+      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Password'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,56.8" sap2010:WorkflowViewState.IdRef="NTypeInto_5" InteractionMode="SameAsCard" IsPassword="True" ScopeIdentifier="f98b2caf-9dbb-4a25-820d-2a6a7ca05636" Text="M9*7V?hJ" Version="V5">
+        <uix:NTypeInto.Target>
+          <uix:TargetAnchorable BrowserURL="idcs-2168b9fffeea413d902e69f0217cf1cc.identity.oraclecloud.com/ui/v1/signin" ContentHash="ZEkGBtB10kWFx3CULkVCKw" DesignTimeRectangle="1335, 1283, 1202, 130" DesignTimeScaleFactor="2.5" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='idcs-signin-basic-signin-form-password' tag='OJ-INPUT-PASSWORD' /&gt;&lt;webctrl id='idcs-signin-basic-signin-form-password|input' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='idcs-signin-basic-signin-form-password' tag='OJ-INPUT-PASSWORD' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='idcs-signin-basic-signin-form-password|input' tag='INPUT' type='password' class='oj-inputpassword-input oj-text-field-input oj-component-initnode' aaname='Password' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="4664d248-9e8a-4b09-abe5-fabc8bd37b36" InformativeScreenshot="62bc4ca4e8a1c0f38cabaca2af14b69d.jpg" Reference="XySeAoy6JE21gBYDi-jlIA/8EDTlalXNE-qa6olhd3ffA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Cloud Sign In' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+            <uix:TargetAnchorable.Anchors>
+              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                <uix:Target DesignTimeRectangle="1375, 1325, 146, 41" ElementType="Text" FullSelectorArgument="&lt;webctrl id='idcs-signin-basic-signin-form-password-labelled-by' tag='OJ-LABEL' /&gt;&lt;webctrl id='idcs-signin-basic-signin-form-password-labelled-by|label' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl id='idcs-signin-basic-signin-form-password-labelled-by' tag='OJ-LABEL' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='idcs-signin-basic-signin-form-password-labelled-by|label' tag='LABEL' type='' class='oj-component-initnode' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Password' /&gt;" Guid="54987d6b-34ee-4c86-90be-0481c8fdd670" SearchSteps="FuzzySelector" />
+              </scg:List>
+            </uix:TargetAnchorable.Anchors>
+            <uix:TargetAnchorable.PointOffset>
+              <uix:PointOffset />
+            </uix:TargetAnchorable.PointOffset>
+          </uix:TargetAnchorable>
+        </uix:NTypeInto.Target>
+        <uix:NTypeInto.VerifyOptions>
+          <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+            <uix:VerifyExecutionTypeIntoOptions.Retry>
+              <InArgument x:TypeArguments="x:Boolean" />
+            </uix:VerifyExecutionTypeIntoOptions.Retry>
+            <uix:VerifyExecutionTypeIntoOptions.Timeout>
+              <InArgument x:TypeArguments="x:Double" />
+            </uix:VerifyExecutionTypeIntoOptions.Timeout>
+          </uix:VerifyExecutionTypeIntoOptions>
+        </uix:NTypeInto.VerifyOptions>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </uix:NTypeInto>
+      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Next'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,56.8" sap2010:WorkflowViewState.IdRef="NClick_11" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="f98b2caf-9dbb-4a25-820d-2a6a7ca05636" Version="V5">
+        <uix:NClick.Target>
+          <uix:TargetAnchorable BrowserURL="idcs-2168b9fffeea413d902e69f0217cf1cc.identity.oraclecloud.com/ui/v1/signin" ContentHash="pbS7iIt3o0uu5FiL0yVJsw" DesignTimeRectangle="1335, 1563, 1202, 106" DesignTimeScaleFactor="2.5" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='idcs-signin-basic-signin-form-submit' tag='OJ-BUTTON' /&gt;&lt;webctrl class='*oj-button-label*' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl id='idcs-signin-basic-signin-form-submit' tag='OJ-BUTTON' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl class='*oj-button-label*' tag='DIV' type='' aaname='' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Next' /&gt;" Guid="b0e71687-68ef-45ba-8d0f-79ca44faf7ea" InformativeScreenshot="6dfd950545539c5db56f3b3fc30f813f.jpg" Reference="XySeAoy6JE21gBYDi-jlIA/xyMIJtJ1uU-WnZwr1ARUww" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Cloud Sign In' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+            <uix:TargetAnchorable.PointOffset>
+              <uix:PointOffset />
+            </uix:TargetAnchorable.PointOffset>
+          </uix:TargetAnchorable>
+        </uix:NClick.Target>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </uix:NClick>
+      <uix:NGetText DisplayName="Get Text 'Good afternoon, Natalie…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,56.8" sap2010:WorkflowViewState.IdRef="NGetText_2" ScopeIdentifier="f98b2caf-9dbb-4a25-820d-2a6a7ca05636" TextString="[WelcomeText]" Version="V5">
+        <uix:NGetText.Target>
+          <uix:TargetAnchorable BrowserURL="dabpqy.ds-fa.oraclepdemos.com/fscmUI/faces/FuseWelcome" ContentHash="UiGTM7NY3USwUfwPV1aWZw" DesignTimeRectangle="717, 673, 1363, 103" DesignTimeScaleFactor="2.5" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl adf-view='/AtkLayerHomePageTF/AtkLayerHomePage' tag='DIV' /&gt;&lt;webctrl adf-relative-id='ot3' tag='SPAN' /&gt;&lt;webctrl tag='H1' /&gt;" FuzzySelectorArgument="&lt;webctrl adf-view='/AtkLayerHomePageTF/AtkLayerHomePage' tag='DIV' matching:adf-view='fuzzy' fuzzylevel:adf-view='0.0' /&gt;&lt;webctrl adf-relative-id='ot3' tag='SPAN' matching:adf-relative-id='fuzzy' fuzzylevel:adf-relative-id='0.0' /&gt;&lt;webctrl tag='H1' type='' class='' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="3025cab8-db34-4c02-b149-1cbea44281d4" InformativeScreenshot="b130ef45e2aa4e71690bbc0b4cdfdb09.jpg" Reference="XySeAoy6JE21gBYDi-jlIA/I9vSODYfREmCy4iwzTa5QQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Oracle Fusion Cloud Applications' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+            <uix:TargetAnchorable.PointOffset>
+              <uix:PointOffset />
+            </uix:TargetAnchorable.PointOffset>
+          </uix:TargetAnchorable>
+        </uix:NGetText.Target>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </uix:NGetText>
+      <uta:VerifyExpression AlternativeVerificationTitle="{x:Null}" Expression="{x:Null}" KeepScreenshots="{x:Null}" OutputMessageFormat="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" ContinueOnFailure="True" DisplayName="Verify Expression (VerifyExpression)" sap:VirtualizedContainerService.HintSize="616,114.4" sap2010:WorkflowViewState.IdRef="VerifyExpression_1" TakeScreenshotInCaseOfFailingAssertion="False" TakeScreenshotInCaseOfSucceedingAssertion="False" />
+    </Sequence>
+  </Sequence>
+</Activity>

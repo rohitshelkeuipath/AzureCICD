@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Sold-To Party",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "pVGWd6zRuEa1HFezuEqfmQ",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/pVGWd6zRuEa1HFezuEqfmQ",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/4RIjBWE_YE6DQ_ZEenNUww",
+  "Created": "2026-11-26T10:25:43.8223026Z",
+  "Updated": "2026-11-26T10:25:43.8223026Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

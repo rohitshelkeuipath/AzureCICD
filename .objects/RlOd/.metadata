@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome: Home - S/4HANA Cloud_App",
+  "Type": "App",
+  "Id": "RlOd6mh_W0WLHkq9Kqbr2A",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/RlOd6mh_W0WLHkq9Kqbr2A",
+  "Created": "2026-11-26T11:34:28.6111694Z",
+  "Updated": "2026-11-26T11:34:28.6111694Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

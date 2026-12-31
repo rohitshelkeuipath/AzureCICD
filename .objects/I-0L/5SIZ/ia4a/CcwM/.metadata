@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Continue Button",
+  "Description": "Continue button that submits the SAP Cloud sign-in form",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "CcwMS6Wet0K4cQB8nr1A2Q",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/CcwMS6Wet0K4cQB8nr1A2Q",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/ia4ayZuepUOj0HxA1CRxwg",
+  "Created": "2026-12-01T13:27:55.279959Z",
+  "Updated": "2026-12-01T13:27:55.279959Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

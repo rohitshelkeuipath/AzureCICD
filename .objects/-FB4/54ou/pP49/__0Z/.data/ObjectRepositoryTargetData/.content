@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="gDpLg8KL10-CbWTBmYdV_A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dabpqy.ds-fa.oraclepdemos.com/fscmUI/redwood/procurement/requisitions" DesignTimeRectangle="188, 1111, 839, 382" DesignTimeScaleFactor="2.5" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='myRequisition0' redwood-id='myRequisitioncurrentindex' tag='OJ-SP-CARD' /&gt;&lt;webctrl class='*oj-sp-card-common-horizontal-padding*' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl id='myRequisition0' redwood-id='myRequisitioncurrentindex' tag='OJ-SP-CARD' matching:id='fuzzy' fuzzylevel:id='0.0' matching:redwood-id='fuzzy' fuzzylevel:redwood-id='0.0' /&gt;&lt;webctrl class='*oj-sp-card-common-horizontal-padding*' tag='DIV' type='' aaname='' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Pending approval&amp;#xA;Requisition 381717&amp;#xA;&amp;#xA;Optical mouse Cream&amp;#xA;&amp;#xA;1 Line' /&gt;" Guid="9fb54c5a-2d35-4d85-9fcc-3715414ef8cb" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Self Service Procurement Home - Search - Oracle Fusion Cloud Applications' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="0d05022930ef0245d3a94636303405d4.jpg" xmlns="">0dJNkct5yaEmPM2YqaiDmTA</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

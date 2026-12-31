@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Material",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "Xko8WD8REUCcl-IZqWFOXg",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/Xko8WD8REUCcl-IZqWFOXg",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/4RIjBWE_YE6DQ_ZEenNUww",
+  "Created": "2026-11-26T10:25:44.7803601Z",
+  "Updated": "2026-11-26T10:25:44.7803601Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

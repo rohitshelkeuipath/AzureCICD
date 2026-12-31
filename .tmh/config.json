@@ -1,0 +1,9 @@
+{
+  "issueKeyTestcaseValues": {},
+  "testManagerBasePath": "https://staging.uipath.com/testcloud_team/demo/testmanager_",
+  "defaultProject": {
+    "id": "ec16981a-9c95-0000-3b98-0b48d138d9b8",
+    "name": "DEMO_TEST_AUTOMATION",
+    "key": "SAP"
+  }
+}

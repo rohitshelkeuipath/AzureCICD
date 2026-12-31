@@ -1,0 +1,118 @@
+{
+  "name": "TestAutomationProject_OracleDemo",
+  "projectId": "6f0c3ec1-4f61-4e59-8f5d-1e89501ca09d",
+  "description": "Test Automation Project",
+  "main": "Main.xaml",
+  "dependencies": {
+    "UiPath.Database.Activities": "[3.1.0]",
+    "UiPath.DataService.Activities": "[26.10.1]",
+    "UiPath.Excel.Activities": "[3.6.0-preview]",
+    "UiPath.System.Activities": "[26.2.4]",
+    "UiPath.Testing.Activities": "[25.10.1]",
+    "UiPath.UIAutomation.Activities": "26.10.2",
+    "UiPath.WebAPI.Activities": "[2.5.3]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "25.10.14.0",
+  "projectVersion": "1.0.245155724",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Tests",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "5b927c0c-96d2-4f8b-aeee-82a5177f52ae",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Testcases\\E2E - ZCC Order Creation till RFP Trigger.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "5cdfce4b-9a0b-468a-b3bf-b99e8e413fcb",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Testcases\\TC01_Create_Purchase_Requisition.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "1101ee3b-06ed-48c1-9216-cc1df81c4cc3",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Testcases\\TC02_E2E_ZCC_Order_Creation_Till_RFP_Trigger.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "461e983e-0844-48f9-a13f-9a04818e8279",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Testcases\\TC03_SAP_VA01_Standard_Order_Creation.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "783bdd37-29a6-4a5b-9d58-8453775f0096",
+        "testCaseType": "TestCase",
+        "fileName": "Testcases\\TestCase.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "7d3e9a10-5b2c-4f8e-9a61-2c4b8e0f1d57",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Testcases\\TC04_Create_Purchase_Requisition_Video.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "64e15512-658f-41f4-9a71-32d3ea378204",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "API Testing.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "f1803235-e14d-4e21-ba73-afae9628cd00",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "Database Testing.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "59e490b9-4d7c-461f-972d-b48c050832b2",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "CICD Testing.xaml"
+      }
+    ],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "VisualBasic",
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows"
+}

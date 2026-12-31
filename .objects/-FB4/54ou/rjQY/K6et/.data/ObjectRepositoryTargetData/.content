@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="EXfW5TVplkGKP6lfDfSB6Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dabpqy.ds-fa.oraclepdemos.com/fscmUI/redwood/procurement/requisitions" DesignTimeRectangle="56, 285, 996, 44" DesignTimeScaleFactor="1" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='smart-search-filter-homepage' tag='OJ-SP-SMART-SEARCH' /&gt;&lt;webctrl class='*oj-sp-smart-search-padding-6px-vertical*' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl id='smart-search-filter-homepage' tag='OJ-SP-SMART-SEARCH' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl class='*oj-sp-smart-search-padding-6px-vertical*' tag='DIV' type='' aaname='' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="d1693e7e-83f7-4251-a8a5-38bccb4d2c02" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Self Service Procurement Home - Search - Oracle Fusion Cloud Applications' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="bf73aef41a030762cac7a656e76edb49.jpg" xmlns="">0fiihhz9ia0eNsjSljTzy8w</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

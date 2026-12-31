@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="58LWJN0RJ0GJ8c2SQ97HPA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dabpqy.ds-fa.oraclepdemos.com/fscmUI/redwood/procurement/requisitions/tabbar/shopping/editrequisition-header" DesignTimeRectangle="178, 1650, 762, 53" DesignTimeScaleFactor="2.5" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='oj-searchselect-results-oj-selectsingle-1' tag='OJ-LIST-VIEW' /&gt;&lt;webctrl aaname=' Main ' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl id='oj-searchselect-results-oj-selectsingle-1' tag='OJ-LIST-VIEW' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl aaname=' Main ' tag='DIV' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Main' /&gt;" Guid="586b5c20-5641-4935-aac5-0245e0088bbc" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Requisition - Edit - Oracle Fusion Cloud Applications' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="9b4b38633c5cb424fbd07d49ef67a65e.jpg" xmlns="">0nERkEykfX0C5bht_8Fp5JA</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="DD7YkrGrXUOXTo5sHmTeyw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="0, 0, 0, 0" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='form' tag='FORM' /&gt;&lt;webctrl id='j_password' tag='INPUT' /&gt;" Guid="4dae90a2-00bc-456b-8184-6e997c068126" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Sign In*' url='https://annzfbufz.accounts.cloud.sap/saml2*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="80ef46beb03d3ac941680b8ee88f8024.jpg" xmlns="">0b-h5IrbJRUiVc8ECoI0MpA</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="nlGI5Bi5akyfuUt3zuBjwg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dabpqy.ds-fa.oraclepdemos.com/fscmUI/redwood/procurement/requisitions/tabbar/shopping/shoppingcart" DesignTimeRectangle="1258, 743, 60, 60" DesignTimeScaleFactor="1" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='loading_indicator-progress-circle' redwood-id='loadingIndicatorId' tag='OJ-PROGRESS-CIRCLE' /&gt;&lt;webctrl class='*oj-progress-circle-indeterminate*' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl id='loading_indicator-progress-circle' redwood-id='loadingIndicatorId' tag='OJ-PROGRESS-CIRCLE' matching:id='fuzzy' fuzzylevel:id='0.0' matching:redwood-id='fuzzy' fuzzylevel:redwood-id='0.0' /&gt;&lt;webctrl class='*oj-progress-circle-indeterminate*' tag='DIV' type='' aaname='' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="d9b1cefa-53e8-40f4-92b6-1879c53d8900" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Shopping Cart - View - Oracle Fusion Cloud Applications' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="ea008fd5cfeeb5df2e37b0841daf3b47.jpg" xmlns="">02a_8lQbAiUWUcfHhROVAKQ</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="JIznLET5D0awvr3nBbjSeA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dabpqy.ds-fa.oraclepdemos.com/fscmUI/redwood/procurement/requisitions" DesignTimeRectangle="108, 356, 51, 21" DesignTimeScaleFactor="1" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='smart-search-filter-homepage-suggestions-popup_suggestions-list' tag='OJ-LIST-VIEW' /&gt;&lt;webctrl data-key='autocomplete-keyword' tag='LI' /&gt;&lt;webctrl class='oj-highlighttext-highlighter' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl id='smart-search-filter-homepage-suggestions-popup_suggestions-list' tag='OJ-LIST-VIEW' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl data-key='autocomplete-keyword' tag='LI' matching:data-key='fuzzy' fuzzylevel:data-key='0.0' /&gt;&lt;webctrl class='oj-highlighttext-highlighter' tag='SPAN' type='' aaname='Mouse' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Mouse' /&gt;" Guid="28ae39b4-7a77-4633-a45b-4c6396b5abf9" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Self Service Procurement Home - Search - Oracle Fusion Cloud Applications' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="80d12f887318b957bc926a55e9386dc1.jpg" xmlns="">0KzopsvhPIkSODdxVhbCltg</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

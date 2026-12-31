@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="22rYonOYDkqTmZIGtHR4lA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dabpqy.ds-fa.oraclepdemos.com/fscmUI/redwood/procurement/requisitions" DesignTimeRectangle="49, 654, 107, 36" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl redwood-id='uidfooter' tag='OJ-SP-CARD-FOOTER' /&gt;&lt;webctrl tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl redwood-id='uidfooter' tag='OJ-SP-CARD-FOOTER' matching:redwood-id='fuzzy' fuzzylevel:redwood-id='0.0' /&gt;&lt;webctrl tag='BUTTON' type='' class='BaseButtonStyles_styles_base__jvi3ds0 BaseButtonStyles_styles_sizes_sm__jvi3ds2e BaseButtonStyles_styles_variants_outlined_base__jvi3dsp BaseButtonStyles_styles_styled__jvi3ds1 BaseButtonStyles_styles_styledOutline__jvi3ds2' aaname='Add to Cart' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Add to Cart' /&gt;" Guid="6715256b-cbc4-4e68-8b3e-6817142341d9" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Self Service Procurement Home - Search - Oracle Fusion Cloud Applications' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="242cd63adc07ca1fcfb5d7aab3a376c4.jpg" xmlns="">0Ig9AaN9iTUSylVBebo1JfQ</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

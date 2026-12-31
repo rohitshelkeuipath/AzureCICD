@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Search Or App Launch Field",
+  "Description": "Search or app launch text box in the Fiori Launchpad shell header",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "D86nrCursEaypYz-OZgIjA",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/D86nrCursEaypYz-OZgIjA",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/oKJg5qIJGUGiu9WSLPsSuw",
+  "Created": "2026-12-01T13:30:06.2052371Z",
+  "Updated": "2026-12-01T13:30:06.2052371Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

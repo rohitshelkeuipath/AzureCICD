@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Division",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "Zeul7tMr2k2PyQhRBYWFYQ",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/Zeul7tMr2k2PyQhRBYWFYQ",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/HlyHd3ez1kyrWxAHl9AXUg",
+  "Created": "2026-11-26T10:25:43.4064844Z",
+  "Updated": "2026-11-26T10:25:43.4064844Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

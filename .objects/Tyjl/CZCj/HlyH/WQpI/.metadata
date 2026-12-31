@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Distribution Channel",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "WQpIiIQMCkyRnUzkE9qnHA",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/WQpIiIQMCkyRnUzkE9qnHA",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/HlyHd3ez1kyrWxAHl9AXUg",
+  "Created": "2026-11-26T10:25:43.227578Z",
+  "Updated": "2026-11-26T10:25:43.227578Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

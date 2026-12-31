@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="auDiuW3tW06SAzGEF8SgxQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dabpqy.ds-fa.oraclepdemos.com/fscmUI/redwood/procurement/requisitions" DesignTimeRectangle="1622, 1285, 592, 212" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='addedToCartMessages' tag='OJ-MESSAGES' /&gt;&lt;webctrl class='*oj-message-body*' tag='DIV' /&gt;" Guid="8f584337-bf60-472d-b2a9-d6010b58e7bf" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Self Service Procurement Home - Search - Oracle Fusion Cloud Applications' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d435a3c1aa4406e17c7a50fd7b569f3d.jpg" xmlns="">0bjEl7ySdu0SRMG-VA8Blfw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

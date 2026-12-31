@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Cart",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "21tgG4Ev5kO3iVv-fKk8dA",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/21tgG4Ev5kO3iVv-fKk8dA",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/rjQY5kzAIkG_awrJAYJDQA",
+  "Created": "2026-10-06T13:08:22.1302384Z",
+  "Updated": "2026-10-06T13:08:22.1302384Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

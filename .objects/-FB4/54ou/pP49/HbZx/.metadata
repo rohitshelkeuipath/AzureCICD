@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Couldn't derive charge …",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "HbZxmKOTpkioLOZ1E9t3pg",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/HbZxmKOTpkioLOZ1E9t3pg",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/pP496hrGf0GbQSV4W4TaFw",
+  "Created": "2026-10-08T08:58:13.8721824Z",
+  "Updated": "2026-10-08T08:58:13.8721824Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

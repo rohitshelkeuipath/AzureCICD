@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="IZMlNDSroUyFO70lFgnkIQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-16, -16, 3872, 2312" BrowserType="Chrome" Selector="&lt;html app='chrome.exe' title='*Home - S/*' url='https://my419202.s4hana.cloud.sap/ui#Shell-home*' /&gt;" Url="https://my419202.s4hana.cloud.sap/ui#Shell-home" Version="V3">
+      <imageRef attrName="InformativeScreenshot" originalValue="51183ab0a2d7fdfc6a2b27599d5d2562.jpg" xmlns="">0Y8_BKa3QuU-B8EoW1h-iQA</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

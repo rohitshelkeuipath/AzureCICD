@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="SLH7dJ_P7kynOX5Q3zwq1g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dabpqy.ds-fa.oraclepdemos.com/fscmUI/redwood/procurement/requisitions/tabbar/shopping/shoppingcart" DesignTimeRectangle="633, 538, 36, 36" DesignTimeScaleFactor="1" ElementType="CheckBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='shoppingCart_collection_container' tag='OJ-SP-COLLECTION-CONTAINER' /&gt;&lt;webctrl tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='shoppingCart_collection_container' tag='OJ-SP-COLLECTION-CONTAINER' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl tag='INPUT' type='checkbox' class='oj-selectorbox' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="387df7e6-aa86-48db-ae99-8ca95241e4f8" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Shopping Cart - View - Oracle Fusion Cloud Applications' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="669, 546, 46, 20" ElementType="Text" FullSelectorArgument="&lt;webctrl id='shoppingCart_collection_container' tag='OJ-SP-COLLECTION-CONTAINER' /&gt;&lt;webctrl class='*oj-sp-collection-container-results-label*' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl id='shoppingCart_collection_container' tag='OJ-SP-COLLECTION-CONTAINER' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl class='*oj-sp-collection-container-results-label*' tag='DIV' type='' aaname='1 item' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='1 item' /&gt;" Guid="32ca8d35-da05-4349-bcb3-c67ab6126fc9" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="84a2bf1d2c692c341023615843a408a8.jpg" xmlns="">0MCFQ5PTTe0arHWO8nHyb3w</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

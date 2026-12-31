@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9K50bNF9FkyJMeJrVqtw9Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dabpqy.ds-fa.oraclepdemos.com/fscmUI/redwood/procurement/requisitions" DesignTimeRectangle="1161, 2136, 260, 160" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='inappnav_IANNavList' redwood-id='uidIANNavList' tag='OJ-NAVIGATION-LIST' /&gt;&lt;webctrl class='*oj-sp-in-app-navigation-li*' id='inappnav_navItem_tab_cart' redwood-id='internalIdPrefixcurrentdataid' tag='LI' /&gt;" Guid="82f3b34c-dafa-4b53-8dbc-57859294764e" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Self Service Procurement Home - Search - Oracle Fusion Cloud Applications' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6010b452483fcb983b254eaa01d84c91.jpg" xmlns="">0PfaK1bwErE-T6mvZM9-AXA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

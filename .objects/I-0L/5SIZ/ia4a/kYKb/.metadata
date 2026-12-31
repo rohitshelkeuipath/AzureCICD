@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Email Or User Name",
+  "Description": "Email or User Name text box on the SAP Cloud sign-in form",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "kYKb_OgXXE2Vd_Z2MMSwNA",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/kYKb_OgXXE2Vd_Z2MMSwNA",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/ia4ayZuepUOj0HxA1CRxwg",
+  "Created": "2026-12-01T13:27:55.1109072Z",
+  "Updated": "2026-12-01T13:27:55.1109072Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,15 @@
+﻿{
+  "Name": "SAP - Automate SAP with Agentic AI",
+  "Type": "App",
+  "Id": "TyjlRRC2Y0mArf3rurvoqA",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/TyjlRRC2Y0mArf3rurvoqA",
+  "Created": "2026-11-24T09:17:23.6213027Z",
+  "Updated": "2026-11-26T10:21:08.3673471Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

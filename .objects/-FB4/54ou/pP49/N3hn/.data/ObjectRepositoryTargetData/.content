@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-2eoe8_ZZECfL-Wx0Ce2VQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dabpqy.ds-fa.oraclepdemos.com/fscmUI/redwood/procurement/requisitions/tabbar/shopping/edit-delivery-billing" DesignTimeRectangle="3377, 550, 319, 86" DesignTimeScaleFactor="2.5" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl redwood-id='uidprimaryActionFromHeader' tag='OJ-SP-PRIMARY-ACTION-FEEDBACK' /&gt;&lt;webctrl class='*oj-button-label*' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl redwood-id='uidprimaryActionFromHeader' tag='OJ-SP-PRIMARY-ACTION-FEEDBACK' matching:redwood-id='fuzzy' fuzzylevel:redwood-id='0.0' /&gt;&lt;webctrl class='*oj-button-label*' tag='DIV' type='' aaname='' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Save and Close' /&gt;" Guid="4603c843-c21c-44ad-85ce-2091cbb3158f" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Delivery Billing - Edit - Oracle Fusion Cloud Applications' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="cf2b9e56ebd716f8ff3d52a28aee4755.jpg" xmlns="">04z-u5FQuqEeHLANQRwLSZA</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

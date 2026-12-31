@@ -1,0 +1,14 @@
+﻿{
+  "Name": "SAP Cloud Sign In",
+  "Description": "SAP Cloud Identity sign-in page for the SAP S/4HANA Cloud Partner Demo tenant",
+  "Type": "Screen",
+  "Id": "ia4ayZuepUOj0HxA1CRxwg",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/ia4ayZuepUOj0HxA1CRxwg",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/5SIZCGuJtUuzRTS81InHpw",
+  "Created": "2026-12-01T13:27:13.602351Z",
+  "Updated": "2026-12-01T13:27:13.602351Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

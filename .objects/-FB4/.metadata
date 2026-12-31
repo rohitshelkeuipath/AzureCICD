@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome: Oracle Fusion Cloud Applications_App",
+  "Type": "App",
+  "Id": "-FB4FHQ91EWMEPjAVvzsXQ",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/-FB4FHQ91EWMEPjAVvzsXQ",
+  "Created": "2026-10-06T13:05:32.378573Z",
+  "Updated": "2026-10-06T13:05:32.378573Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

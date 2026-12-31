@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="DuDsjfkckU-30mOS91w7yg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dabpqy.ds-fa.oraclepdemos.com/fscmUI/redwood/procurement/requisitions/tabbar/shopping/editrequisition-header" DesignTimeRectangle="196, 1304, 542, 53" DesignTimeScaleFactor="2.5" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='favorite' tag='OJ-OPTION' /&gt;" FuzzySelectorArgument="&lt;webctrl id='favorite' tag='OJ-OPTION' type='' class='oj-complete' aaname='  Select favorite charge account' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Select favorite charge account' /&gt;" Guid="080b23bb-15b8-4497-a3c3-111259748839" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Requisition - Edit - Oracle Fusion Cloud Applications' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="20efc5b00402a1a8184739754aa78920.jpg" xmlns="">04M49tnuQjEKlGM3D6Nd4-A</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

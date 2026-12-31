@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Create Standard Order: Initial Screen",
+  "Type": "Screen",
+  "Id": "HlyHd3ez1kyrWxAHl9AXUg",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/HlyHd3ez1kyrWxAHl9AXUg",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/CZCjC9U-KEybuQwBMbvvvg",
+  "Created": "2026-11-24T09:17:23.7406545Z",
+  "Updated": "2026-11-26T10:25:41.9490542Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

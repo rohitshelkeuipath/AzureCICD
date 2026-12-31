@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Fiori Launchpad Home",
+  "Description": "SAP S/4HANA Cloud Fiori Launchpad home page",
+  "Type": "Screen",
+  "Id": "oKJg5qIJGUGiu9WSLPsSuw",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/oKJg5qIJGUGiu9WSLPsSuw",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/El6Tr4AGfkiITX2Ki4bEIg",
+  "Created": "2026-12-01T13:29:47.4791134Z",
+  "Updated": "2026-12-01T13:29:47.4791134Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

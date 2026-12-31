@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Add to Cart",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "SAfQs6mmWUmPn4TUDcf0Og",
+  "Reference": "XySeAoy6JE21gBYDi-jlIA/SAfQs6mmWUmPn4TUDcf0Og",
+  "ParentRef": "XySeAoy6JE21gBYDi-jlIA/rjQY5kzAIkG_awrJAYJDQA",
+  "Created": "2026-10-06T13:08:00.8378504Z",
+  "Updated": "2026-10-06T13:08:00.8378504Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

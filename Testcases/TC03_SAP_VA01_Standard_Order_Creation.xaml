@@ -1,0 +1,289 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Testcases_TC03_SAP_VA01_Standard_Order_Creation" this:Testcases_TC03_SAP_VA01_Standard_Order_Creation.in_OrderType="OR" this:Testcases_TC03_SAP_VA01_Standard_Order_Creation.in_SalesOrganization="1710" this:Testcases_TC03_SAP_VA01_Standard_Order_Creation.in_DistributionChannel="10" this:Testcases_TC03_SAP_VA01_Standard_Order_Creation.in_Division="00" this:Testcases_TC03_SAP_VA01_Standard_Order_Creation.in_SoldToParty="1000001" this:Testcases_TC03_SAP_VA01_Standard_Order_Creation.in_ShipToParty="1000001" this:Testcases_TC03_SAP_VA01_Standard_Order_Creation.in_CustomerReference="AUTO-VA01-20261126" this:Testcases_TC03_SAP_VA01_Standard_Order_Creation.in_CustomerReferenceDate="26.11.2026" this:Testcases_TC03_SAP_VA01_Standard_Order_Creation.in_Material="TG11" this:Testcases_TC03_SAP_VA01_Standard_Order_Creation.in_OrderQuantity="1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:this="clr-namespace:" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:uta="clr-namespace:UiPath.Testing.Activities;assembly=UiPath.Testing.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_OrderType" Type="InArgument(x:String)" />
+    <x:Property Name="in_SalesOrganization" Type="InArgument(x:String)" />
+    <x:Property Name="in_DistributionChannel" Type="InArgument(x:String)" />
+    <x:Property Name="in_Division" Type="InArgument(x:String)" />
+    <x:Property Name="in_SoldToParty" Type="InArgument(x:String)" />
+    <x:Property Name="in_ShipToParty" Type="InArgument(x:String)" />
+    <x:Property Name="in_CustomerReference" Type="InArgument(x:String)" />
+    <x:Property Name="in_CustomerReferenceDate" Type="InArgument(x:String)" />
+    <x:Property Name="in_Material" Type="InArgument(x:String)" />
+    <x:Property Name="in_OrderQuantity" Type="InArgument(x:String)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.Testing.Activities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>netstandard</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="TC03 | SAP VA01 - Create Standard Order" sap:VirtualizedContainerService.HintSize="842,492.8566666666667" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="sapMessageType" />
+      <Variable x:TypeArguments="x:String" Name="sapMessageText" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence sap2010:Annotation.AnnotationText="Uses generic editable sample defaults. Replace these with valid master data for the connected SAP system. Precondition: SAP user is already logged in; this test does not perform login." DisplayName="SAP VA01 | Given - Generic Sample Order Data" sap:VirtualizedContainerService.HintSize="650,56.8" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </Sequence>
+    <Sequence DisplayName="SAP VA01 | When - Enter Standard Order Data" sap:VirtualizedContainerService.HintSize="650,56.8" sap2010:WorkflowViewState.IdRef="Sequence_3">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Create Standard Order: Overview" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="686,2021.6" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="Simulate" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.Never]" ScopeGuid="9545ddca-9c38-40e2-af8d-213ffcfebec9" Version="V2">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="684,1774" sap2010:WorkflowViewState.IdRef="Sequence_4">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <Sequence sap2010:Annotation.AnnotationText="Step 1 | Use SAP transaction VA01 only. Sample values are editable test inputs, not guaranteed valid master data." DisplayName="SAP VA01 | Enter order type and sales area" sap:VirtualizedContainerService.HintSize="650,1244.4" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <uix:NSAPCallTransaction DisplayName="Call SAP transaction VA01" sap:VirtualizedContainerService.HintSize="616,175.6" sap2010:WorkflowViewState.IdRef="NSAPCallTransaction_1" Prefix="/n" ScopeIdentifier="9545ddca-9c38-40e2-af8d-213ffcfebec9" Transaction="VA01" Version="V5" />
+                <uix:NTypeInto ActivateBefore="True" sap2010:Annotation.AnnotationText="Step 2 | OR: Create Standard Order Initial Screen/Order Type | Sample: OR" ClickBeforeMode="Single" DisplayName="Type Into 'Order Type' (sample OR)" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,246.4" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="9545ddca-9c38-40e2-af8d-213ffcfebec9" Text="[in_OrderType]" Version="V5">
+                  <uix:NTypeInto.Target>
+                    <uix:TargetAnchorable ContentHash="qIIdVX2nmEqDv9PEGTlOdg" DesignTimeRectangle="494, 491, 99, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='usr/ctxtVBAK-AUART' /&gt;" Guid="b003ec2c-ad57-4fe4-b718-adec09b57df1" InformativeScreenshot="8d2f7a47e7328608fd20aaee772788c6.jpg" Reference="XySeAoy6JE21gBYDi-jlIA/uC8_9FBxFUO6FFs13D72Bg" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Create Sales Documents' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                      <uix:TargetAnchorable.PointOffset>
+                        <uix:PointOffset X="0" Y="0" />
+                      </uix:TargetAnchorable.PointOffset>
+                    </uix:TargetAnchorable>
+                  </uix:NTypeInto.Target>
+                </uix:NTypeInto>
+                <uix:NTypeInto ActivateBefore="True" sap2010:Annotation.AnnotationText="Step 3 | OR: Create Standard Order Initial Screen/Sales Organization | Sample: 1710" ClickBeforeMode="Single" DisplayName="Type Into 'Sales Organization' (sample 1710)" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,246.4" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="SameAsCard" ScopeIdentifier="9545ddca-9c38-40e2-af8d-213ffcfebec9" Text="[in_SalesOrganization]" Version="V5">
+                  <uix:NTypeInto.Target>
+                    <uix:TargetAnchorable ContentHash="_aobWxpvNUaW5XXr-6nqAQ" DesignTimeRectangle="494, 656, 99, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='usr/ctxtVBAK-VKORG' /&gt;" Guid="367251e7-6a64-40c4-98ce-3e4c7499614c" InformativeScreenshot="afabd4f6ce2be5a07451ec886190f6ee.jpg" Reference="XySeAoy6JE21gBYDi-jlIA/d-eDnGiFJUmhe2rWMWYvsA" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Create Sales Documents' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                      <uix:TargetAnchorable.PointOffset>
+                        <uix:PointOffset X="0" Y="0" />
+                      </uix:TargetAnchorable.PointOffset>
+                    </uix:TargetAnchorable>
+                  </uix:NTypeInto.Target>
+                </uix:NTypeInto>
+                <uix:NTypeInto ActivateBefore="True" sap2010:Annotation.AnnotationText="Step 4 | OR: Create Standard Order Initial Screen/Distribution Channel | Sample: 10" ClickBeforeMode="Single" DisplayName="Type Into 'Distribution Channel' (sample 10)" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,246.4" sap2010:WorkflowViewState.IdRef="NTypeInto_3" InteractionMode="SameAsCard" ScopeIdentifier="9545ddca-9c38-40e2-af8d-213ffcfebec9" Text="[in_DistributionChannel]" Version="V5">
+                  <uix:NTypeInto.Target>
+                    <uix:TargetAnchorable ContentHash="8eUMXv3B_U2TwTm2ixgmbQ" DesignTimeRectangle="494, 711, 59, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='usr/ctxtVBAK-VTWEG' /&gt;" Guid="e4a7d368-96be-4dea-bb5f-8e360defcc67" InformativeScreenshot="c85d46613eb2b5bd7563921ea3cb18d9.jpg" Reference="XySeAoy6JE21gBYDi-jlIA/WQpIiIQMCkyRnUzkE9qnHA" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Create Sales Documents' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                      <uix:TargetAnchorable.PointOffset>
+                        <uix:PointOffset X="0" Y="0" />
+                      </uix:TargetAnchorable.PointOffset>
+                    </uix:TargetAnchorable>
+                  </uix:NTypeInto.Target>
+                </uix:NTypeInto>
+                <uix:NTypeInto ActivateBefore="True" sap2010:Annotation.AnnotationText="Step 5 | OR: Create Standard Order Initial Screen/Division | Sample: 00; Enter opens the VA01 order overview" ClickBeforeMode="Single" DisplayName="Type Into 'Division' and press Enter" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,237.6" sap2010:WorkflowViewState.IdRef="NTypeInto_4" InteractionMode="HardwareEvents" ScopeIdentifier="9545ddca-9c38-40e2-af8d-213ffcfebec9" Text="[in_Division &amp; &quot;[k(enter)]&quot;]" Version="V5">
+                  <uix:NTypeInto.Target>
+                    <uix:TargetAnchorable ContentHash="r5HhSWazykGaChJlxPsLWA" DesignTimeRectangle="494, 766, 59, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='usr/ctxtVBAK-SPART' /&gt;" Guid="2a323b83-b36b-445f-b368-8ec6a2dbd7b4" InformativeScreenshot="dc06bfc67ee81cb166b7c84c42b53696.jpg" Reference="XySeAoy6JE21gBYDi-jlIA/Zeul7tMr2k2PyQhRBYWFYQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Create Sales Documents' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                      <uix:TargetAnchorable.PointOffset>
+                        <uix:PointOffset X="0" Y="0" />
+                      </uix:TargetAnchorable.PointOffset>
+                    </uix:TargetAnchorable>
+                  </uix:NTypeInto.Target>
+                </uix:NTypeInto>
+              </Sequence>
+              <Sequence sap2010:Annotation.AnnotationText="Step 6 | Fill customer/header/item fields on the captured order overview screen. Sample date must match SAP's displayed date format." DisplayName="SAP VA01 | Enter customer, reference and item" sap:VirtualizedContainerService.HintSize="650,469.6" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <uix:NTypeInto ActivateBefore="True" sap2010:Annotation.AnnotationText="Step 6 | OR: Create Standard Order Overview/Sold-To Party | Sample: 1000001; Enter confirms customer" ClickBeforeMode="Single" DisplayName="Type Into 'Sold-To Party' and press Enter" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,246.4" sap2010:WorkflowViewState.IdRef="NTypeInto_5" InteractionMode="HardwareEvents" ScopeIdentifier="9545ddca-9c38-40e2-af8d-213ffcfebec9" Text="[in_SoldToParty &amp; &quot;[k(enter)]&quot;]" Version="V5">
+                  <uix:NTypeInto.Target>
+                    <uix:TargetAnchorable ContentHash="ZYmNvJCmtEmtds1_1CLO0g" DesignTimeRectangle="394, 436, 219, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='usr/subSUBSCREEN_HEADER:SAPMV45A:4021/subPART-SUB:SAPMV45A:4701/ctxtKUAGV-KUNNR' /&gt;" Guid="15e8a8bc-43f6-4305-9754-3f2c7dbc4bbf" InformativeScreenshot="c4be366cdaf4f5dd1d78efe83e1debfe.jpg" Reference="XySeAoy6JE21gBYDi-jlIA/pVGWd6zRuEa1HFezuEqfmQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Create Standard Order: Overview' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                      <uix:TargetAnchorable.PointOffset>
+                        <uix:PointOffset X="0" Y="0" />
+                      </uix:TargetAnchorable.PointOffset>
+                    </uix:TargetAnchorable>
+                  </uix:NTypeInto.Target>
+                </uix:NTypeInto>
+                <uix:NTypeInto ActivateBefore="True" sap2010:Annotation.AnnotationText="Step 7 | OR: Create Standard Order Overview/Ship-to party | Sample: 1000001" ClickBeforeMode="Single" DisplayName="Type Into 'Ship-to party'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NTypeInto_6" InteractionMode="SameAsCard" Text="[in_ShipToParty]" Version="V5">
+                  <uix:NTypeInto.Target>
+                    <uix:TargetAnchorable ContentHash="dpzFPlwVFku16RSWvpdv6g" DesignTimeRectangle="394, 491, 219, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='usr/subSUBSCREEN_HEADER:SAPMV45A:4021/subPART-SUB:SAPMV45A:4701/ctxtKUWEV-KUNNR' /&gt;" Guid="6a3b323e-e0ec-4683-aa6f-29e0df579975" InformativeScreenshot="97e0c6b5a7dcbad306eba9f4f14bf918.jpg" Reference="XySeAoy6JE21gBYDi-jlIA/GXITUEc8mk2lp4oMKWpGNg" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Create Standard Order: Overview' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                      <uix:TargetAnchorable.PointOffset>
+                        <uix:PointOffset X="0" Y="0" />
+                      </uix:TargetAnchorable.PointOffset>
+                    </uix:TargetAnchorable>
+                  </uix:NTypeInto.Target>
+                </uix:NTypeInto>
+                <uix:NTypeInto ActivateBefore="True" sap2010:Annotation.AnnotationText="Step 8 | OR: Create Standard Order Overview/Customer Reference | Sample: AUTO-VA01-20261126" ClickBeforeMode="Single" DisplayName="Type Into 'Customer Reference'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NTypeInto_7" InteractionMode="SameAsCard" Text="[in_CustomerReference]" Version="V5">
+                  <uix:NTypeInto.Target>
+                    <uix:TargetAnchorable ContentHash="5it8x4NobkmIfRcDWNjq2Q" DesignTimeRectangle="394, 546, 459, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='usr/subSUBSCREEN_HEADER:SAPMV45A:4021/txtVBKD-BSTKD' /&gt;" Guid="99e973fc-2afb-4d7a-b619-94b015f1034c" InformativeScreenshot="6024a17407073bcfa4dd28295affb181.jpg" Reference="XySeAoy6JE21gBYDi-jlIA/bXGxesWDgkqopmEWG7tipQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Create Standard Order: Overview' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                      <uix:TargetAnchorable.PointOffset>
+                        <uix:PointOffset X="0" Y="0" />
+                      </uix:TargetAnchorable.PointOffset>
+                    </uix:TargetAnchorable>
+                  </uix:NTypeInto.Target>
+                </uix:NTypeInto>
+                <uix:NTypeInto ActivateBefore="True" sap2010:Annotation.AnnotationText="Step 9 | OR: Create Standard Order Overview/Customer Ref Date | Sample: 26.11.2026; adjust to SAP locale if needed" ClickBeforeMode="Single" DisplayName="Type Into 'Customer Ref Date'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NTypeInto_8" InteractionMode="SameAsCard" Text="[in_CustomerReferenceDate]" Version="V5">
+                  <uix:NTypeInto.Target>
+                    <uix:TargetAnchorable ContentHash="ALWwSR6qKkGfFud-2OQrWQ" DesignTimeRectangle="1174, 546, 219, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='usr/subSUBSCREEN_HEADER:SAPMV45A:4021/ctxtVBKD-BSTDK' /&gt;" Guid="6a62bf2a-522d-4e67-9019-c53dfbbbc2f8" InformativeScreenshot="340e2b6918198cda5bf7fd609b17977d.jpg" Reference="XySeAoy6JE21gBYDi-jlIA/kAX211wSiEG1glQ6o-8NTg" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Create Standard Order: Overview' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                      <uix:TargetAnchorable.PointOffset>
+                        <uix:PointOffset X="0" Y="0" />
+                      </uix:TargetAnchorable.PointOffset>
+                    </uix:TargetAnchorable>
+                  </uix:NTypeInto.Target>
+                </uix:NTypeInto>
+                <uix:NTypeInto ActivateBefore="True" sap2010:Annotation.AnnotationText="Step 10 | OR: Create Standard Order Overview/Material | Sample: TG11" ClickBeforeMode="Single" DisplayName="Type Into 'Material'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NTypeInto_9" InteractionMode="SameAsCard" Text="[in_Material]" Version="V5">
+                  <uix:NTypeInto.Target>
+                    <uix:TargetAnchorable ContentHash="pG9rk8fwDEuzRtQE2TS2MA" DesignTimeRectangle="256, 1421, 810, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap colTooltip='Material' id='usr/tabsTAXI_TABSTRIP_OVERVIEW/tabpT\01/ssubSUBSCREEN_BODY:SAPMV45A:4400/subSUBSCREEN_TC:SAPMV45A:4900/tblSAPMV45ATCTRL_U_ERF_AUFTRAG' tableRow='0' /&gt;" Guid="3913edd6-6a24-42f2-993c-812288f88a5e" InformativeScreenshot="56244cf5259d65b86b4ddcf920110c18.jpg" Reference="XySeAoy6JE21gBYDi-jlIA/Xko8WD8REUCcl-IZqWFOXg" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Create Standard Order: Overview' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                      <uix:TargetAnchorable.PointOffset>
+                        <uix:PointOffset X="0" Y="0" />
+                      </uix:TargetAnchorable.PointOffset>
+                    </uix:TargetAnchorable>
+                  </uix:NTypeInto.Target>
+                </uix:NTypeInto>
+                <uix:NTypeInto ActivateBefore="True" sap2010:Annotation.AnnotationText="Step 11 | OR: Create Standard Order Overview/Order Quantity | Sample: 1" ClickBeforeMode="Single" DisplayName="Type Into 'Order Quantity'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NTypeInto_10" InteractionMode="SameAsCard" Text="[in_OrderQuantity]" Version="V5">
+                  <uix:NTypeInto.Target>
+                    <uix:TargetAnchorable ContentHash="RvjXXQTvfkK-Msi3AUHINA" DesignTimeRectangle="1398, 1421, 390, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap colTooltip='Order Quantity' id='usr/tabsTAXI_TABSTRIP_OVERVIEW/tabpT\01/ssubSUBSCREEN_BODY:SAPMV45A:4400/subSUBSCREEN_TC:SAPMV45A:4900/tblSAPMV45ATCTRL_U_ERF_AUFTRAG' tableRow='0' /&gt;" Guid="3197017b-c2e8-451c-8435-ca23d01f1061" InformativeScreenshot="a0475a11a636702da523b642fb58add4.jpg" Reference="XySeAoy6JE21gBYDi-jlIA/JvYRCF4ebU-8-Riv6dNTEg" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Create Standard Order: Overview' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                      <uix:TargetAnchorable.PointOffset>
+                        <uix:PointOffset X="0" Y="0" />
+                      </uix:TargetAnchorable.PointOffset>
+                    </uix:TargetAnchorable>
+                  </uix:NTypeInto.Target>
+                </uix:NTypeInto>
+                <uix:NClick ActivateBefore="True" sap2010:Annotation.AnnotationText="Step 12 | OR: Create Standard Order Overview/Save button | Target not present in the existing Object Repository; Indicate the SAP Save toolbar button before running. This action creates an SAP order." ClickType="Single" DisplayName="TODO Indicate - Click SAP 'Save' to create the standard order" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" Version="V5" />
+                <uix:NSAPReadStatusbar MessageData="{x:Null}" MessageId="{x:Null}" MessageNumber="{x:Null}" sap2010:Annotation.AnnotationText="Read the SAP status bar to verify the VA01 save result." DisplayName="Read SAP status bar after save" sap2010:WorkflowViewState.IdRef="NSAPReadStatusbar_1" MessageText="[sapMessageText]" MessageType="[sapMessageType]" Version="V5" />
+              </Sequence>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.OCREngine>
+          <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+            <ActivityFunc.Argument>
+              <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+            </ActivityFunc.Argument>
+          </ActivityFunc>
+        </uix:NApplicationCard.OCREngine>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="-16, -16, 3872, 2312" ContentHash="OE0x3MyTG0yyhd9AWND99g" FilePath="C:\Program Files\SAP\FrontEnd\SAPGUI\saplogon.exe" IconBase64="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" InformativeScreenshot="2e33bf8034a45c34b810ac2645f64fc8.jpg" Reference="XySeAoy6JE21gBYDi-jlIA/4RIjBWE_YE6DQ_ZEenNUww" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Create Standard Order: Overview' /&gt;" Version="V3">
+            <uix:TargetApp.Arguments>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.Arguments>
+          </uix:TargetApp>
+        </uix:NApplicationCard.TargetApp>
+      </uix:NApplicationCard>
+    </Sequence>
+    <Sequence DisplayName="SAP VA01 | Then - Verify order creation result" sap:VirtualizedContainerService.HintSize="650,48" sap2010:WorkflowViewState.IdRef="Sequence_7">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <uta:VerifyExpression KeepScreenshots="{x:Null}" Result="{x:Null}" ScreenshotsPath="{x:Null}" AlternativeVerificationTitle="VA01 order save reports SAP success" ContinueOnFailure="False" DisplayName="Verify SAP status message indicates success" Expression="[sapMessageType = &quot;S&quot; AndAlso Not String.IsNullOrWhiteSpace(sapMessageText)]" sap:VirtualizedContainerService.HintSize="616,114.4" sap2010:WorkflowViewState.IdRef="VerifyExpression_1" OutputMessageFormat="SAP status type should be S and status text should be present after Save" TakeScreenshotInCaseOfFailingAssertion="True" TakeScreenshotInCaseOfSucceedingAssertion="False" />
+    </Sequence>
+  </Sequence>
+</Activity>

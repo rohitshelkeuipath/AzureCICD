@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rZLKG1NVfUytk7K0Xh4N4g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="2245, 1975, 211, 80" DesignTimeScaleFactor="2.5" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='logOnFormSubmit' tag='BUTTON' type='submit' class='ids-button fn-button ids-button--primary fn-button--emphasized ids-button--login js-button-login' aaname='Continue' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:text='Continue' /&gt;" Guid="40f83e0c-6ef6-4569-bfe2-491bbc7ab185" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Sign In*' url='https://annzfbufz.accounts.cloud.sap/saml2*' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target DesignTimeRectangle="2275, 1987, 151, 55" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='logOnFormSubmit' tag='DIV' type='' class='fn-button__text' aaname='Continue' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:text='Continue' /&gt;" Guid="eac7a8e6-b0d1-4686-947a-26fcaaa18a1e" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="00007ba2467103a5f5fb2fd6023c125c.jpg" xmlns="">0v_sXmotq_keOEHRdt14-hg</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
